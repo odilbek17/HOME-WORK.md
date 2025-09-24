@@ -1,0 +1,9 @@
+[
+  { "id": "p1", "name": "Olma", "category": "Meva", "price": 12000, "quantity": 50 },
+  { "id": "p2", "name": "Banan", "category": "Meva", "price": 15000, "quantity": 40 },
+  { "id": "p3", "name": "Sut", "category": "Sut mahsulotlari", "price": 18000, "quantity": 30 },
+  { "id": "p4", "name": "Non", "category": "Non va pishiriqlar", "price": 5000, "quantity": 100 },
+  { "id": "p5", "name": "Tuz", "category": "Qoshimchalar", "price": 3000, "quantity": 80 },
+  { "id": "p6", "name": "Shakar", "category": "Qoshimchalar", "price": 7000, "quantity": 60 }
+  
+]
